@@ -20,7 +20,7 @@ jobs:
         uses: "actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd"
 
       - name: "Setup Python"
-        uses: "actions/setup-python@2e3e4b15a884dc73a63f962bff250a855150a234"
+        uses: "actions/setup-python@bb5e5575e12eb054fcabfc659449102a2e4d0c9d"
         with:
           python-version: "3.x"
 
